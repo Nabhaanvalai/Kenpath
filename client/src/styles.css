@@ -46,6 +46,10 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .error { background: #faf0ef; color: var(--error); }
 .error .text-button { margin-left: 12px; }
 .notice { background: var(--soft); margin-top: 20px; }
+.demo-box { background: var(--soft); border-radius: 9px; padding: 12px 14px; font-size: 13px; margin-top: 20px; }
+.demo-box p { margin: 0 0 6px; }
+.demo-box p:last-child { margin-bottom: 0; }
+.demo-box code { font-size: 12px; }
 .success-notice { background: #f1f6f2; color: var(--success); display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
 .field-error { color: var(--error); font-size: 12px; margin-top: -12px; }
 .field-help { color: var(--muted); font-size: 11px; margin-top: -12px; }
